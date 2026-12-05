@@ -52,17 +52,32 @@ export const sortingOptions = [
     value: 'xau',
   },
   {
-    label: 'BTC',
-    value: 'btc',
+    label: 'INR',
+    value: 'inr',
   },
 
   {
-    label: 'ETH',
-    value: 'eth',
+    label: 'MXN',
+    value: 'mxn',
   },
-
   {
-    label: 'USDT',
-    value: 'usdt',
+    label: 'ZAR',
+    value: 'zar',
+  },
+  {
+    label: 'TRY',
+    value: 'try',
+  },
+  {
+    label: 'ILS',
+    value: 'ils',
+  },
+  {
+    label: 'SEK',
+    value: 'sek',
+  },
+  {
+    label: 'DKK',
+    value: 'dkk',
   },
 ];

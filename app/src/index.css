@@ -6,6 +6,7 @@
 
 #root {
   overflow-y: auto;
+  background-image: linear-gradient(to right, white, #bfb4cc59);
 }
 
 .app {
@@ -14,7 +15,6 @@
   justify-content: space-between;
   align-items: center;
   height: 100vh;
-  background-image: linear-gradient(to right, white, #bfb4cc59);
 }
 
 body {
