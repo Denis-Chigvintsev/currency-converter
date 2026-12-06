@@ -11,6 +11,7 @@ export default function Form_2() {
           onChange={(option: any) => form2_store.setStore(option.value)}
           options={sortingOptions}
           defaultValue={sortingOptions[1]}
+          isSearchable={false}
         />
       </div>
     </section>
